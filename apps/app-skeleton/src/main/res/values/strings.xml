@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Skeleton</string>
+  <string name="ad_banner">ca-app-pub-xxx/yyy</string>
+  <string name="ad_interstitial">ca-app-pub-xxx/zzz</string>
+  <string name="desc_short">Skeleton app.</string>
+  <string name="search">Cari…</string>
+</resources>
+

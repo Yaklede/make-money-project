@@ -1,0 +1,7 @@
+<resources>
+  <string name="app_name">Habit Tracker Lite</string>
+  <string name="desc_short">Catat kebiasaan harian secara offline.</string>
+  <string name="placeholder">Tulis kebiasaan…</string>
+  <string name="action_add">Tambah</string>
+</resources>
+
